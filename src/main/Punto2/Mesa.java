@@ -55,9 +55,6 @@ public class Mesa {
 
 
     public double pagarCuenta(TarjetaCredito tarjeta, int propina) {
-        if (pedido == null) {
-            throw new RuntimeException("La mesa no tiene pedido asignado");
-        }
         if (!pedido.estaConfirmado()) {
             throw new RuntimeException("El pedido debe estar confirmado antes de pagar");
         }
