@@ -8,7 +8,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 public class TarjetaViedmaTest {
 
     @Test
-    public void testViedma() {
+    public void testViedma() { // no se porque sale este error
         Mesa mesa = new Mesa(4);
         mesa.ocuparMesa();
         mesa.agregarItem(new Bebida("CocaCola", 1000), 2);   // 2000 bebidas
